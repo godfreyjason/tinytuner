@@ -38,7 +38,7 @@ lr_scheduler_type: cosine
 optim: paged_adamw_32bit
 group_by_length: true
 warmup_ratio: 0.1
-eval_steps: 25
+eval_steps: 0.01
 save_strategy: epoch
 logging_steps: 1
 weight_decay: 0.3
